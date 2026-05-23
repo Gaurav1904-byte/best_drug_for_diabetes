@@ -1,0 +1,6 @@
+[2026-05-04 02:52:28,589] Loading train and test data
+[2026-05-04 02:52:28,794] Train Columns: ['gender', 'age', 'bmi', 'glucose', 'hba1c', 'insulin', 'pregnancies', 'blood_pressure', 'cholesterol', 'hypertension', 'heart_disease', 'smoking_history', 'diabetes_label', 'source', 'diabetes_type', 'diabetes_type_name', 'has_pregnancy_data', 'age_group']
+[2026-05-04 02:53:20,493] Loading train and test data
+[2026-05-04 02:53:20,658] Train Columns: ['gender', 'age', 'bmi', 'glucose', 'hba1c', 'insulin', 'pregnancies', 'blood_pressure', 'cholesterol', 'hypertension', 'heart_disease', 'smoking_history', 'diabetes_label', 'source', 'diabetes_type', 'diabetes_type_name', 'has_pregnancy_data', 'age_group']
+[2026-05-04 02:54:45,694] Loading train and test data
+[2026-05-04 02:54:45,887] Train Columns: ['gender', 'age', 'bmi', 'glucose', 'hba1c', 'insulin', 'pregnancies', 'blood_pressure', 'cholesterol', 'hypertension', 'heart_disease', 'smoking_history', 'diabetes_label', 'source', 'diabetes_type', 'diabetes_type_name', 'has_pregnancy_data', 'age_group']
